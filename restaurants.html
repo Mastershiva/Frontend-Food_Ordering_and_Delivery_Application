@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurants - Food & Good</title>
+    <meta name="description"
+        content="Browse restaurants near you. Order from the best local restaurants with fast delivery.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="restaurants-page">
+    <!-- Navigation -->
+    <nav class="navbar navbar-solid" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🍔</span>
+                <span class="logo-text">Food &<span class="highlight"> Good</span></span>
+            </a>
+            <div class="search-bar">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Search for restaurants or cuisines...">
+            </div>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Restaurants</span>
+            </nav>
+            <h1>Discover Restaurants</h1>
+            <p>Find the best restaurants near you</p>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters-wrapper">
+                <div class="cuisine-filters" id="cuisineFilters">
+                    <button class="filter-btn active" data-cuisine="all">All</button>
+                    <button class="filter-btn" data-cuisine="indian">🍛 Indian</button>
+                    <button class="filter-btn" data-cuisine="italian">🍕 Italian</button>
+                    <button class="filter-btn" data-cuisine="chinese">🥡 Chinese</button>
+                    <button class="filter-btn" data-cuisine="american">🍔 American</button>
+                    <button class="filter-btn" data-cuisine="japanese">🍣 Japanese</button>
+                    <button class="filter-btn" data-cuisine="mexican">🌮 Mexican</button>
+                    <button class="filter-btn" data-cuisine="thai">🍜 Thai</button>
+                    <button class="filter-btn" data-cuisine="mediterranean">🥙 Mediterranean</button>
+                    <button class="filter-btn" data-cuisine="bbq">🍖 BBQ</button>
+                </div>
+                <div class="sort-filter">
+                    <select id="sortSelect">
+                        <option value="rating">Sort by Rating</option>
+                        <option value="delivery">Delivery Time</option>
+                        <option value="name">Name A-Z</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurants Grid -->
+    <section class="restaurants-section">
+        <div class="container">
+            <div class="restaurants-count">
+                <span id="restaurantCount">12</span> restaurants found
+            </div>
+            <div class="restaurants-grid" id="restaurantsGrid">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCart">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items populated by JavaScript -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">₹0</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 FoodHub. All rights reserved. Made with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

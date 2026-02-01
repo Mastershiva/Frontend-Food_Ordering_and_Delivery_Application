@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food & Good- Delicious Food Delivered Fast</title>
+    <meta name="description"
+        content="Order food from the best restaurants near you. Fast delivery, amazing taste, and the best prices.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🍔</span>
+                <span class="logo-text">Food &<span class="highlight"> Good</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#featured">Featured</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <a href="restaurants.html" class="btn btn-primary nav-order-btn">Order Now</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline class="hero-video" id="heroVideo">
+                <source
+                    src="https://assets.mixkit.co/videos/preview/mixkit-top-view-of-a-variety-of-delicious-dishes-being-displayed-48601-large.mp4"
+                    type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">🔥 #1 Food Delivery App</div>
+            <h1 class="hero-title">
+                Delicious Food,<br>
+                <span class="gradient-text">Delivered Fast</span>
+            </h1>
+            <p class="hero-subtitle">
+                Order from 500+ restaurants with free delivery. Fresh, hot meals at your doorstep in 30 minutes or less.
+            </p>
+            <div class="hero-cta">
+                <a href="restaurants.html" class="btn btn-primary btn-lg">
+                    <span>Order Now</span>
+                    <span class="btn-icon">→</span>
+                </a>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Restaurants</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">30min</span>
+                        <span class="stat-label">Fast Delivery</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Explore</span>
+                <h2 class="section-title">What Are You Craving?</h2>
+                <p class="section-subtitle">Choose from a variety of cuisines and satisfy your hunger</p>
+            </div>
+            <div class="categories-grid">
+                <a href="restaurants.html?cuisine=pizza" class="category-card">
+                    <div class="category-icon">🍕</div>
+                    <h3>Pizza</h3>
+                    <span class="category-count">45 places</span>
+                </a>
+                <a href="restaurants.html?cuisine=burger" class="category-card">
+                    <div class="category-icon">🍔</div>
+                    <h3>Burgers</h3>
+                    <span class="category-count">38 places</span>
+                </a>
+                <a href="restaurants.html?cuisine=indian" class="category-card">
+                    <div class="category-icon">🍛</div>
+                    <h3>Indian</h3>
+                    <span class="category-count">62 places</span>
+                </a>
+                <a href="restaurants.html?cuisine=chinese" class="category-card">
+                    <div class="category-icon">🥡</div>
+                    <h3>Chinese</h3>
+                    <span class="category-count">41 places</span>
+                </a>
+                <a href="restaurants.html?cuisine=japanese" class="category-card">
+                    <div class="category-icon">🍣</div>
+                    <h3>Japanese</h3>
+                    <span class="category-count">28 places</span>
+                </a>
+                <a href="restaurants.html?cuisine=mexican" class="category-card">
+                    <div class="category-icon">🌮</div>
+                    <h3>Mexican</h3>
+                    <span class="category-count">33 places</span>
+                </a>
+                <a href="restaurants.html?cuisine=thai" class="category-card">
+                    <div class="category-icon">🍜</div>
+                    <h3>Thai</h3>
+                    <span class="category-count">25 places</span>
+                </a>
+                <a href="restaurants.html?cuisine=desserts" class="category-card">
+                    <div class="category-icon">🍰</div>
+                    <h3>Desserts</h3>
+                    <span class="category-count">52 places</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Restaurants Section -->
+    <section class="featured" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Top Rated</span>
+                <h2 class="section-title">Featured Restaurants</h2>
+                <p class="section-subtitle">Handpicked restaurants loved by our customers</p>
+            </div>
+            <div class="featured-grid" id="featuredGrid">
+                <!-- Populated by JavaScript -->
+            </div>
+            <div class="featured-cta">
+                <a href="restaurants.html" class="btn btn-outline btn-lg">View All Restaurants →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Simple Process</span>
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">Get your favorite food in 3 easy steps</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">📍</div>
+                    <h3>Choose Location</h3>
+                    <p>Enter your delivery address to find restaurants near you</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">🍽️</div>
+                    <h3>Select Restaurant</h3>
+                    <p>Browse menus and pick your favorite dishes from top restaurants</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">🚀</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Sit back and relax while we deliver your food hot and fresh</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Promo Section -->
+    <section class="app-promo">
+        <div class="container">
+            <div class="promo-content">
+                <div class="promo-text">
+                    <span class="section-badge">Get The App</span>
+                    <h2>Download Our App</h2>
+                    <p>Get exclusive offers and track your orders in real-time. Available on iOS and Android.</p>
+                    <div class="app-buttons">
+                        <button class="app-btn">
+                            <span class="app-icon">🍎</span>
+                            <div class="app-text">
+                                <span>Download on the</span>
+                                <strong>App Store</strong>
+                            </div>
+                        </button>
+                        <button class="app-btn">
+                            <span class="app-icon">▶️</span>
+                            <div class="app-text">
+                                <span>Get it on</span>
+                                <strong>Google Play</strong>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                <div class="promo-image">
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="app-preview">
+                                <div class="app-header-mock">🍔 FoodHub</div>
+                                <div class="app-card-mock"></div>
+                                <div class="app-card-mock"></div>
+                                <div class="app-btn-mock">Order Now</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">🍔</span>
+                        <span class="logo-text">Food<span class="highlight">Hub</span></span>
+                    </a>
+                    <p>Delivering happiness one meal at a time. Your favorite food from the best restaurants, right at
+                        your doorstep.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📺</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="restaurants.html">Restaurants</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Live Chat</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FoodHub. All rights reserved. Made with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCart">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items populated by JavaScript -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">₹0</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
